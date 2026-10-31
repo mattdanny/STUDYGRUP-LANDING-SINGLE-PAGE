@@ -4,6 +4,14 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "INFO UPDATE LINK TERBARU WEBSITE STUDYGRUPMAHASISWA",
   description: "Halaman Ini Hanya Digunakan Sebagai Info Live Update Alamat Website Apps STUDYGRUPMAHASISWA",
+  icons: {
+    icon: [
+      { url: "/assets/aistudio/favicon_logo_3d_studygrup_4ba9b0c9.png", type: "image/png" },
+      { url: "/favicon.png", type: "image/png" },
+    ],
+    shortcut: "/assets/aistudio/favicon_logo_3d_studygrup_4ba9b0c9.png",
+    apple: "/assets/aistudio/favicon_logo_3d_studygrup_4ba9b0c9.png",
+  },
   openGraph: {
     title: "INFO UPDATE LINK TERBARU WEBSITE STUDYGRUPMAHASISWA",
     description: "Halaman Ini Hanya Digunakan Sebagai Info Live Update Alamat Website Apps STUDYGRUPMAHASISWA",

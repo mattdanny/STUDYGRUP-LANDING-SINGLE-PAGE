@@ -1,8 +1,12 @@
 import SLogo from '@/components/SLogo';
+import ShareScreenshotButton from '@/components/ShareScreenshotButton';
 
 export default function HomePage() {
   return (
-    <main className="min-h-screen relative flex items-center justify-center p-3 sm:p-6 md:p-10 bg-gradient-to-br from-slate-100 via-rose-50/30 to-slate-200/90 font-sans overflow-x-hidden">
+    <main
+      id="full-page-capture"
+      className="min-h-screen relative flex items-center justify-center p-3 sm:p-6 md:p-10 bg-gradient-to-br from-slate-100 via-rose-50/30 to-slate-200/90 font-sans overflow-x-hidden"
+    >
       {/* Subtle ambient lighting orbs to make the glass effect visible */}
       <div
         className="absolute top-12 left-1/4 w-80 h-80 rounded-full bg-red-400/10 blur-3xl pointer-events-none -z-10"
@@ -46,6 +50,21 @@ export default function HomePage() {
             className="text-[#0000ee] hover:text-[#0000aa] underline font-medium break-all transition-colors"
           >
             https://studygrupmahasiswaa.my.id
+          </a>
+        </p>
+
+        {/* Studygrup Tryout Section */}
+        <p className="mt-6 text-sm sm:text-base text-[#4b5563]">
+          Studygrup Tryout :
+        </p>
+        <p className="mt-2 text-base sm:text-lg">
+          <a
+            href="https://studygruptryout.my.id"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[#0000ee] hover:text-[#0000aa] underline font-medium break-all transition-colors"
+          >
+            https://studygruptryout.my.id
           </a>
         </p>
 
@@ -99,6 +118,9 @@ export default function HomePage() {
           <SLogo className="w-16 h-22 sm:w-20 sm:h-28" />
         </div>
       </div>
+
+      {/* Bottom-right Full Page Screenshot Share Button */}
+      <ShareScreenshotButton />
     </main>
   );
 }
